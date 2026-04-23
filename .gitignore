@@ -5,3 +5,4 @@ playwright-report/
 .netlify/
 .DS_Store
 *.log
+deploy-*.zip

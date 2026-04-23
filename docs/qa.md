@@ -42,4 +42,4 @@ Open `http://localhost:4173` and confirm:
 - `npm run build` passes and writes `dist/`.
 - `npm run test:browser` passes against the configured local server.
 - Netlify build settings match `docs/deployment.md`.
-- Live URL placeholders have been replaced after the first successful deploy.
+- Live URLs in the docs match the current Netlify production deploy.

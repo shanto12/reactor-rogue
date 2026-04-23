@@ -2,13 +2,15 @@
 
 Reactor Rogue ships as a static Vite build. Netlify can build and serve it directly from `dist`.
 
-## Live Placeholders
+## Live Deployment
 
-- Live game: `TBD_NETLIFY_LIVE_URL`
-- Deploy dashboard: `TBD_NETLIFY_DEPLOYS_URL`
-- Site name: `TBD_NETLIFY_SITE_NAME`
-- Production branch: `TBD_PRODUCTION_BRANCH`
-- Release owner: `TBD_RELEASE_OWNER`
+- Live game: https://reactor-rogue.netlify.app
+- Deploy permalink: https://69ea8b08b565e65b4f94a469--reactor-rogue.netlify.app
+- Deploy dashboard: https://app.netlify.com/projects/reactor-rogue
+- Site name: `reactor-rogue`
+- GitHub repository: https://github.com/shanto12/reactor-rogue
+- Production branch: `main`
+- Release owner: `shanto12`
 
 ## Netlify Settings
 
@@ -46,14 +48,14 @@ npx netlify deploy --dir=dist
 npx netlify deploy --prod --dir=dist
 ```
 
-Replace the placeholder URLs in `README.md` and this file after the Netlify site is created.
+The current production deploy was published from a verified local build.
 
 ## Connected Git Deploy
 
 For a connected Netlify site:
 
 1. Connect the repository in Netlify.
-2. Set the production branch to `TBD_PRODUCTION_BRANCH`.
+2. Set the production branch to `main`.
 3. Confirm the build command is `npm run build`.
 4. Confirm the publish directory is `dist`.
 5. Trigger a deploy preview for each pull request or working branch.

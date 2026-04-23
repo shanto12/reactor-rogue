@@ -4,9 +4,10 @@ Reactor Rogue is a top-down browser roguelite built with Phaser, TypeScript, and
 
 ## Live
 
-- Live game: `TBD_NETLIFY_LIVE_URL`
-- Netlify deploys: `TBD_NETLIFY_DEPLOYS_URL`
-- Production branch: `TBD_PRODUCTION_BRANCH`
+- Live game: https://reactor-rogue.netlify.app
+- Netlify project: https://app.netlify.com/projects/reactor-rogue
+- GitHub repository: https://github.com/shanto12/reactor-rogue
+- Production branch: `main`
 
 ## Gameplay
 
@@ -80,5 +81,5 @@ The browser smoke test writes screenshots under `test-results/` and expects the 
 ## Docs
 
 - `docs/gameplay.md`: play loop, systems, pickups, waves, and controls
-- `docs/deployment.md`: Netlify setup, environment placeholders, and release flow
+- `docs/deployment.md`: Netlify setup, live URLs, and release flow
 - `docs/qa.md`: local, browser, and pre-deploy QA commands

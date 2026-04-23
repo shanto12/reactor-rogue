@@ -2,6 +2,11 @@
   "name": "reactor-rogue",
   "version": "1.0.0",
   "private": true,
+  "homepage": "https://reactor-rogue.netlify.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shanto12/reactor-rogue.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
